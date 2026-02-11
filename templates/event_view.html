@@ -1,0 +1,9 @@
+{% extends "base_view.html" %}
+
+{% block title %}Семінари}{% endblock %}
+{% block header %}Онлайн семінари{% endblock %}
+{% block description %} Передивіться календар наступних зустрічей {{ post_id }}{% endblock %}
+
+{% block content %}
+    <p>Дата події: {{ year }}-{{ month }}-{{ day }}</p>
+{% endblock %}
