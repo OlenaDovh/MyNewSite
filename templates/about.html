@@ -1,0 +1,86 @@
+{% extends "base_structure/base.html" %}
+
+{% block content %}
+    <div class="container px-4 py-5" id="custom-cards">
+        <h2 class="pb-2 border-bottom">Core Values</h2>
+        <p>
+            Our values reflect the heart and soul of Blizzard. They serve as the foundation of our culture and as the
+            guideposts for how we treat one another, show up for our players, and make decisions.
+        </p>
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+            <div class="col">
+                <div
+                        class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                        style="background-image: url(https://blz-contentstack-images.akamaized.net/v3/assets/blta8f9a8e092360c6c/blt8e170b2446bbe93b/64f74951d9826920ba0ed1eb/value_love_of_play_thumb.jpg)"
+                >
+                    <div
+                            class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"
+                    >
+                        <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">
+                            {{ slogan_1|upper }}
+                        </h3>
+                        <ul class="d-flex list-unstyled mt-auto">
+                            <li class="me-auto">
+                                <img
+                                        src="https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt37fe02642ce9e864/6573577153df9f764697ac6f/Grey_Background_Tier_Skip_1920x1080.png"
+                                        alt="Bootstrap"
+                                        width="40"
+                                        height="32"
+                                        class="rounded-circle border border-white"
+                                />
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                        class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                        style="background-image: url(https://blz-contentstack-images.akamaized.net/v3/assets/blta8f9a8e092360c6c/blt290105f860fdc875/64f74ba10d91ee087e54febb/value_strength_in_diversity_thumb.jpg)"
+                >
+                    <div
+                            class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"
+                    >
+                        <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">
+                            {{ slogan_2|upper }}
+                        </h3>
+                        <ul class="d-flex list-unstyled mt-auto">
+                            <li class="me-auto">
+                                <img
+                                        src="https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt37fe02642ce9e864/6573577153df9f764697ac6f/Grey_Background_Tier_Skip_1920x1080.png"
+                                        alt="Bootstrap"
+                                        width="40"
+                                        height="32"
+                                        class="rounded-circle border border-white"
+                                />
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div
+                        class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+                        style="background-image: url(https://blz-contentstack-images.akamaized.net/v3/assets/blta8f9a8e092360c6c/blt4ebb750b5b251c98/6500c21a4d2a7690189738de/value_boundless_curiosity_thumb.jpg)"
+                >
+                    <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1">
+                        <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">
+                            {{ slogan_1|upper }}
+                        </h3>
+                        <ul class="d-flex list-unstyled mt-auto">
+                            <li class="me-auto">
+                                <img
+                                        src="https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt37fe02642ce9e864/6573577153df9f764697ac6f/Grey_Background_Tier_Skip_1920x1080.png"
+                                        alt="Bootstrap"
+                                        width="40"
+                                        height="32"
+                                        class="rounded-circle border border-white"
+                                />
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

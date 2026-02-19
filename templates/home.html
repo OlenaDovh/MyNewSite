@@ -1,0 +1,120 @@
+{% extends "base_structure/base.html" %}
+{% block content %}
+    <main>
+        <div id="myCarousel" class="carousel slide mb-lg-5" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button
+                        type="button"
+                        data-bs-target="#myCarousel"
+                        data-bs-slide-to="0"
+                        class="active"
+                        aria-current="true"
+                        aria-label="Slide 1"
+                ></button>
+                <button
+                        type="button"
+                        data-bs-target="#myCarousel"
+                        data-bs-slide-to="1"
+                        aria-label="Slide 2"
+                ></button>
+                <button
+                        type="button"
+                        data-bs-target="#myCarousel"
+                        data-bs-slide-to="2"
+                        aria-label="Slide 3"
+                ></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://cdn-www.bluestacks.com/bs-images/Activision-Blizzard-To-Launch-Warcraft-Mobile-Games-In-2022-EN1.png"
+                         class="d-block w-100"
+                         alt="Slide image">
+
+                    <div class="container">
+                        <div class="carousel-caption text-start">
+                            <h1>Early Access begins</h1>
+                            <p class="opacity-75">
+                                Pre-purchase the Epic Edition and defend Azeroth against the Void
+                            </p>
+                            <p>
+                                <a class="btn btn-lg btn-primary" href="https://us.shop.battle.net/" rel="external">Buy
+                                    now</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://cdn.phenompeople.com/CareerConnectResources/prod/BLENGLOBAL/images/Hero1-1692198203769.jpg"
+                         class="d-block w-100"
+                         alt="Slide image">
+                    <div class="container">
+                        <div class="carousel-caption">
+                            <h1>Wield forbidden magic as the Warlock</h1>
+                            <p>
+                                Unlock the new class and take on a revamped endgame with brand-new items, sets,
+                                runewords, and more!
+                            </p>
+                            <p><a class="btn btn-lg btn-primary" href="services/">Learn more</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://gamemag.ru/images/uploads/1694/42680d1995d98bb5273cb75d53ef80b4.jpg"
+                         class="d-block w-100"
+                         alt="Slide image">
+                    <div class="container">
+                        <div class="carousel-caption text-end">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button
+                    class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide="prev"
+            >
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+                    class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#myCarousel"
+                    data-bs-slide="next"
+            >
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </main>
+
+    <div class="px-4 pt-5 my-5 text-center border-bottom">
+        <h1 class="display-4 fw-bold text-body-emphasis">
+            Foster Joy and Belonging for Everyone
+        </h1>
+        <div class="col-lg-6 mx-auto">
+            <p class="lead mb-4">
+                We want to redefine what games can be and how you experience them. We aim to balance the love
+                and attention our craft demands while delivering at the speed players expect. Through
+                unparalleled creativity and storytelling, we create immersive universes and iconic characters
+                that are beloved across platforms, borders, backgrounds, and generations - only made possible by
+                building a work environment that nurtures the artistry of game development and unleashes the
+                aspirations of our people.
+            </p>
+        </div>
+        <div class="overflow-hidden" style="max-height: 30vh">
+            <div class="container px-5">
+                <img
+                        src="https://www.techspot.com/images2/news/bigimage/2020/02/2020-02-12-image.jpg"
+                        class="img-fluid border rounded-3 shadow-lg mb-4"
+                        alt="Example image"
+                        width="1800"
+                        height="700"
+                        loading="lazy"
+                />
+            </div>
+        </div>
+    </div>
+
+{% endblock %}

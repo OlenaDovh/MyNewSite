@@ -1,0 +1,63 @@
+{% extends "base_structure/base.html" %}
+{% block content %}
+    <section class="py-5 text-center container"
+             style="background-image: url('https://cdn.wccftech.com/wp-content/uploads/2022/07/Microsoft-Activision-Blizzard.png');
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;">
+        <div class="row py-lg-5">
+            <div class="col-lg-6 col-md-8 mx-auto">
+                <h1 class="fw-bold text-white">Dive into adventure</h1>
+                <p class="fw-bold text-white">Download Battle.net and join a community of millions.</p>
+                <p>
+                    <a href="{{ button_links.download_for_win }}" class="btn btn-primary my-2" target="_blank"
+                       rel="noopener noreferrer">Download for Windows</a>
+                    <a href="{{ button_links.download_for_mob }}" class="btn btn-secondary my-2" target="_blank"
+                       rel="noopener noreferrer">Download for mobile</a>
+                </p>
+            </div>
+        </div>
+    </section>
+    <p class="text-muted">
+        <br> We have {{ services|length }} game{{ services|length|pluralize }}
+    </p>
+    <p></p>
+    <div class="album py-5 bg-light">
+        <div class="container">
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                {% for service in services|slice:":7" %}
+                    <div class="col">
+                        <div class="card shadow-sm">
+
+                            <img src="{{ service.image|default:"https://blz-contentstack-images.akamaized.net/v3/assets/bltf408a0557f4e4998/blt5387d7cefaf9923d/6334e1997e84e17596f9c816/Coins_960x540.png?imwidth=1920&imdensity=1" }}"
+                                 class="card-img-top" alt="{{ service.title }}" width="100%"
+                                 height="225">
+                            <div class="card-body">
+                                <h5 class="card-title">{{ service.title }}</h5>
+                                <p class="card-text">{{ service.description|truncatechars:20|lower }}</p>
+                                <p class="card-text">
+                                    <strong>
+                                        {% if service.price %}
+                                            {{ service.price|floatformat:2 }}UAH
+                                        {% else %}
+                                            Play for free
+                                        {% endif %}
+                                    </strong></p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <a href="{{ service.link|default:'https://us.shop.battle.net' }}"
+                                                rel="external"
+                                                class="btn btn-sm btn-outline-secondary" target="_blank">Buy
+                                        </a>
+                                    </div>
+                                    <small class="text-muted">Updated on {{ today|date:"d-m-Y" }}</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+{% endblock %}
